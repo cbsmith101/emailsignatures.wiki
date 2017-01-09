@@ -8,7 +8,7 @@
 <table id="Table_01" width="901" height="237" border="0" cellpadding="0" cellspacing="0">
 	<tr>
 		<td colspan="5">
-			<img src="![](emailsignatures/Charity-Email-2_01.png)" width="901" height="79" alt=""></td>
+			<img src="![![](https://drive.google.com/drive/folders/0B4q8WUkKHOEDcEVHbVAxRFZrQmc)](emailsignatures/Charity-Email-2_01.png)" width="901" height="79" alt=""></td>
 	</tr>
 	<tr>
 		<td rowspan="3">
